@@ -1,0 +1,37 @@
+{
+  "batch_no": "RM20261202-03",
+  "supplier_name": "榆林某矿业有限公司",
+  "coal_type": "长焰煤（动力煤）",
+  "weighbridge_no": "WB-07",
+  "arrived_at": "2026-12-02 07:50",
+  "gross_tons": 318.00,
+  "tare_tons": 18.00,
+  "lab_report": {
+    "party": "plant_lab",
+    "lab_name": "厂燃料化验室",
+    "report_no": "LAB-20261202-03",
+    "sample_no": "S-1202-03",
+    "tested_at": "2026-12-02 09:10",
+    "measurement": {
+      "mad_pct": 1.00,
+      "mt_pct": 10.50,
+      "qnet_ad_kjkg": 23000.0,
+      "st_ad_pct": 0.60,
+      "ash_ad_pct": 16.80
+    }
+  },
+  "supplier_report": {
+    "party": "supplier",
+    "lab_name": "供方质检中心",
+    "report_no": "SUP-20261201-03",
+    "sample_no": "G-1201-03",
+    "tested_at": "2026-12-01 15:30",
+    "measurement": {
+      "mad_pct": 1.10,
+      "mt_pct": 10.80,
+      "qnet_ad_kjkg": 22100.0,
+      "st_ad_pct": 0.63,
+      "ash_ad_pct": 17.50
+    }
+  }
+}

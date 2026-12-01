@@ -1,0 +1,37 @@
+{
+  "batch_no": "RM20261201-01",
+  "supplier_name": "晋中某煤业有限公司",
+  "coal_type": "烟煤（动力煤）",
+  "weighbridge_no": "WB-07",
+  "arrived_at": "2026-12-01 08:40",
+  "gross_tons": 320.50,
+  "tare_tons": 18.50,
+  "lab_report": {
+    "party": "plant_lab",
+    "lab_name": "厂燃料化验室",
+    "report_no": "LAB-20261201-11",
+    "sample_no": "S-1201-01",
+    "tested_at": "2026-12-01 10:20",
+    "measurement": {
+      "mad_pct": 1.20,
+      "mt_pct": 11.00,
+      "qnet_ad_kjkg": 23150.0,
+      "st_ad_pct": 0.72,
+      "ash_ad_pct": 18.60
+    }
+  },
+  "supplier_report": {
+    "party": "supplier",
+    "lab_name": "供方质检中心",
+    "report_no": "SUP-20261130-07",
+    "sample_no": "G-1130-07",
+    "tested_at": "2026-11-30 16:00",
+    "measurement": {
+      "mad_pct": 1.30,
+      "mt_pct": 11.40,
+      "qnet_ad_kjkg": 23280.0,
+      "st_ad_pct": 0.75,
+      "ash_ad_pct": 18.20
+    }
+  }
+}

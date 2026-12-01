@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "coal-inbound-settlement"
+version = "0.1.0"
+description = "火电厂入厂煤结算服务：收到基热值折算与浮动计价、全水超标扣吨、硫分超标扣价、化验争议留存样复检裁定"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Proprietary" }
+authors = [{ name = "燃料部信息化" }]
+# 纯标准库实现，无第三方运行时依赖；测试使用标准库 unittest。
+dependencies = []
+
+[project.scripts]
+coal-settlement = "coal_settlement.cli:main"
+
+[tool.setuptools]
+packages = ["coal_settlement"]
+
+[tool.unittest]
+start-dir = "tests"
